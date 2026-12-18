@@ -14,7 +14,7 @@ This repository contains the official implementation of the paper:
 
 ## Overview
 
-Data collaboration offers opportunities to improve AI models, but pooling data from different institutions can also harm model performance on their own populations. This work studies how institutions can anticipate such benefits and risks before committing to joint training, without exchanging raw data. We introduce a theoretically grounded framework that estimates the recipient-specific effect of data pooling using a single aggregated gradient from a potential data partner, enabling institutions to pool, decline, or abstain when the evidence is inconclusive. Experiments on synthetic, natural-image, and medical-imaging datasets demonstrate the effectiveness of our framework in identifying beneficial and harmful data additions, supporting more informed data collaboration decisions.
+Data collaboration offers opportunities to improve AI models, but pooling data from different institutions can also harm model performance on their own populations. This work studies how institutions can anticipate such benefits and risks before committing to joint training and raw data exchange. We introduce a theoretically grounded framework that estimates the recipient-specific effect of data pooling using a single aggregated gradient from a potential data partner, enabling institutions to pool, decline, or abstain when the evidence is inconclusive. Experiments on synthetic, natural-image, and medical-imaging datasets demonstrate the effectiveness of our framework in identifying beneficial and harmful data additions, supporting more informed data collaboration decisions.
 <p align="center" style="line-height:0;">
   <img src="./assets/fig.png" alt="fig" width="75%">
 </p>
