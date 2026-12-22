@@ -11,6 +11,7 @@ This repository contains the official implementation of the paper:
 > __Detecting Harm Before Data Pooling__  
 > [Xing Shen](https://xingbpshen.github.io), Yifan Qin, [Mingyang Li](https://scholar.google.com/citations?user=t-yX74gAAAAJ&hl=en), [Changjian Shui](https://cjshui.github.io)  
 > _International Conference on Learning Representations_, 2027  
+> __Paper ([arXiv](https://arxiv.org/abs/2612.34012))__
 
 ## Overview
 
