@@ -3,6 +3,7 @@ Detecting Harm Before Data Pooling
 </h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.34012"><img src="https://img.shields.io/badge/arXiv-2612.34012-b31b1b.svg" alt="arXiv"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11.15-blue.svg" alt="Python Version"></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.10.0-red.svg" alt="PyTorch Version"></a>
 </p>
